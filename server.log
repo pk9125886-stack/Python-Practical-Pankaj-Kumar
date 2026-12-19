@@ -1,0 +1,20 @@
+2026-12-01 09:00:01 INFO Server started successfully on port 8080
+2026-12-01 09:05:12 INFO User login succeeded user=pankaj
+2026-12-01 09:10:44 WARNING High memory usage detected 78%
+2026-12-01 09:15:20 INFO Request processed /api/v1/students
+2026-12-01 09:22:05 ERROR Database connection timeout retrying
+2026-12-01 09:22:10 INFO Database connection restored
+2026-12-01 09:30:00 INFO Cache refreshed successfully
+2026-12-01 09:35:15 WARNING Disk space running low on /var
+2026-12-01 09:40:28 ERROR Failed to send notification email
+2026-12-01 09:45:00 INFO Scheduled backup started
+2026-12-01 09:48:33 INFO Scheduled backup completed
+2026-12-01 09:50:19 INFO User logout user=pankaj
+2026-12-01 09:55:42 WARNING API response latency exceeded threshold
+2026-12-01 10:01:02 INFO Health check passed
+2026-12-01 10:05:11 ERROR Unhandled exception in payment service
+2026-12-01 10:10:00 INFO Worker thread restarted
+2026-12-01 10:15:29 INFO Request processed /api/v1/grades
+2026-12-01 10:20:45 WARNING Deprecated endpoint accessed
+2026-12-01 10:25:10 INFO Health check passed
+2026-12-01 10:30:00 INFO Server shutdown gracefully

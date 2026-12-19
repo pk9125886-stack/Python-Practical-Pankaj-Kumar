@@ -1,0 +1,6 @@
+=== Server Log Analysis Report ===
+Total Lines      : 20
+Total Words      : 136
+Total Characters : 1123
+Severity Counts  : {'INFO': 13, 'WARNING': 4, 'ERROR': 3}
+Top 5 Words      : [('info', 13), ('user', 4), ('warning', 4), ('api', 3), ('error', 3)]
